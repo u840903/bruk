@@ -1,0 +1,14 @@
+{
+  "name": "bruk",
+  "owner": {
+    "name": "u840903"
+  },
+  "description": "Personal conventions that span all projects.",
+  "plugins": [
+    {
+      "name": "bruk",
+      "source": "./plugins/bruk",
+      "description": "Personal conventions that span all projects."
+    }
+  ]
+}
