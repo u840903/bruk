@@ -1,6 +1,6 @@
-# bruk
+**bruk** [brʉːk] *noun* (Swedish): 1. custom, practice, use. 2. a mill or works.
 
-*bruk* (Swedish): custom, practice; also a mill or works.
+<hr />
 
 Personal conventions that span all projects, packaged as a Claude Code plugin marketplace.
 
