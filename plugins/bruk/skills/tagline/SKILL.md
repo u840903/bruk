@@ -8,7 +8,7 @@ description: Use when writing or changing a project's one-line pitch: the GitHub
 A project has one short pitch, and it shows up in three places. Keep all three in step:
 
 1. **GitHub description:** `[ipa] · tagline`
-2. **README opening:** a dictionary entry for the name, then `<hr />`, then the tagline as the first sentence (badges may come before it)
+2. **README opening:** a dictionary entry for the name, then `<hr />`, then the tagline on its own line, not bold. Badges and everything after them belong to the `readme` skill.
 3. **Package description** (PyPI, crates.io, npm), if it has one: the tagline on its own, without the phonetics
 
 People usually read the description in a list (pinned cards, search results, link previews) and decide in a couple of seconds whether to click. Write for that reader.
@@ -41,6 +41,8 @@ The first lines of the README are the dictionary entry, which replaces the `# na
 **tegel** [ˈteːɡɛl] *noun* (Swedish): brick; roof tile.
 
 <hr />
+
+Crank-controlled brick-breaker for Playdate, written in C
 ```
 
 Give the part of speech in full (*noun*, *adjective*, *verb*). Number the meanings when a word has more than one: `1. custom, practice, use. 2. a mill or works.` Don't explain the name again further down the README.

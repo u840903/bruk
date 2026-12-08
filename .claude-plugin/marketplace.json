@@ -3,12 +3,12 @@
   "owner": {
     "name": "u840903"
   },
-  "description": "Personal conventions that span all projects.",
+  "description": "Personal conventions for every project, as a Claude Code plugin marketplace",
   "plugins": [
     {
       "name": "bruk",
       "source": "./plugins/bruk",
-      "description": "Personal conventions that span all projects."
+      "description": "Personal conventions for every project, as a Claude Code plugin marketplace"
     }
   ]
 }

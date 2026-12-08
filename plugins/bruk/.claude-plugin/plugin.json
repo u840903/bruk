@@ -1,7 +1,7 @@
 {
   "name": "bruk",
-  "version": "0.2.0",
-  "description": "Personal conventions that span all projects.",
+  "version": "0.3.0",
+  "description": "Personal conventions for every project, as a Claude Code plugin marketplace",
   "author": {
     "name": "u840903"
   }
