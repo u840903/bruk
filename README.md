@@ -17,6 +17,7 @@ Personal conventions that span all projects, packaged as a Claude Code plugin ma
 |---|---|---|
 | `plugins/bruk/core.md` | always on | Added to every session by a SessionStart hook. Keep it short. |
 | `plugins/bruk/skills/name` | skill | Naming: Swedish words, no å/ä/ö, preferably non-compound words. |
+| `plugins/bruk/skills/tagline` | skill | Repo descriptions and README openings: `[ipa] · tagline`, at most 100 characters. |
 
 ## Adding a convention
 
